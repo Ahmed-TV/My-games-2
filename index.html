@@ -12,10 +12,11 @@
 <meta name="apple-mobile-web-app-title" content="Ahmed TV - بنك الألعاب">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color:transparent; -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; touch-action:manipulation; forced-color-adjust:none; }
-  html{color-scheme:light only; background:#FFE3EE;} body{color-scheme:light only;}
-  body {
+  html{color-scheme:light only; background:transparent;} body{color-scheme:light only;}
+  body{background:#FFD6E8 !important; background-image:none !important;}
+body {
     font-family: 'Segoe UI', Tahoma, sans-serif;
-    background: #FFE3EE;
+    background:transparent;
     color: #333;
     min-height: 100vh; overflow-x:hidden; width:100%;
     text-align: center;
@@ -25,7 +26,7 @@
     width: 100%;
     display: flex;
     justify-content: center;
-    background-color: #FFE3EE;
+    background-color:transparent;
   }
 
   .banner-img {
@@ -36,9 +37,7 @@
     object-fit: contain;
   }
 
-  .welcome-section {
-    padding: 20px 15px 10px 15px;
-  }
+  .welcome-section{background:transparent; padding:16px;}
 
   .welcome-section h1 {
     font-size: 2.2rem;
@@ -63,8 +62,7 @@
     line-height: 1.6;
   }
 
-  .games-container {
-    padding: 10px 20px 20px 20px;
+  .games-container{background:transparent; padding: 10px 20px 20px 20px;
   }
 
   .games-grid {
@@ -73,13 +71,13 @@
     gap: 25px; max-width: 1100px; margin: 0 auto;
   }
   .game-card {
-    background: #FFE3EE;
+    background:transparent;
     border: 3px solid #FFD6E8;
-    border-radius: 16px; overflow: hidden;
+    border-radius: 50% 50% 48% 48% / 58% 58% 42% 42%; overflow: hidden;
     text-decoration: none; color: #333;
     transition: transform 0.3s, box-shadow 0.3s;
   }
-  .game-card:nth-child(3n){background:#FFF8D6 !important; border-color:#FFE9A8 !important;} .game-card:nth-child(3n+1){background:#FFE3EE !important; border-color:#FFC2D8 !important;} .game-card:nth-child(3n+2){background:#E0F7FF !important; border-color:#B8E8FF !important;} .game-card:nth-child(4n){background:#E8FFE8 !important;} .game-card:hover {
+  .game-card:nth-child(3n){background:transparent; border-color:#FFE9A8 !important;} .game-card:nth-child(3n+1){background:transparent; border-color:#FFC2D8 !important;} .game-card:nth-child(3n+2){background:transparent; border-color:#B8E8FF !important;} .game-card:nth-child(4n){background:transparent;} .game-card:hover {
     transform: translateY(-6px);
     box-shadow: 0 12px 30px rgba(233,69,96,0.3);
     border-color: #e94560;
@@ -87,7 +85,7 @@
   .game-thumb {
     height: 150px; display: flex;
     align-items: center; justify-content: center;
-    font-size: 4rem; background: linear-gradient(135deg, #e94560, #0f3460);
+    font-size: 4rem; background:transparent;
   }
   .game-info { padding: 16px; }
   .game-info h4 { font-size: 1.2rem; margin-bottom: 6px; }
@@ -96,11 +94,11 @@
   footer { text-align: center; margin-top: 30px; padding-bottom: 20px; color: #666; font-size: 0.85rem; }
 </style>
 </head>
-<body style="background:linear-gradient(180deg,#FFD6E8,#B8E8FF,#FFF8D6) !important;">
+<body >
  
 
-<div id="splash" style="position:fixed;top:0;left:0;width:100%;height:100%;background:#000;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:10px;box-sizing:border-box;">
-<img src="https://ahmed-tv.github.io/My-games/logo.png" style="background:#FFD6E8;width:320px;height:320px;border-radius:50%;border:5px solid #FFD700;object-fit:cover;">
+<div id="splash" style="position:fixed;top:0;left:0;width:100%;height:100%;background:transparent;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:10px;box-sizing:border-box;">
+<img src="https://ahmed-tv.github.io/My-games/logo.png" style="background:transparent;width:320px;height:320px;border-radius:50%;border:5px solid #FFD700;object-fit:cover;">
 <h1 style="color:#FFD700;font-size:4rem;margin:0;line-height:1.1;font-weight:900;text-shadow:2px 2px 0 #000, -1px -1px 0 #000;">Ahmed TV</h1>
 <h2 style="color:#FFD700;font-size:3.8rem;margin:0;line-height:1.2;font-weight:900;text-shadow:2px 2px 0 #000, -1px -1px 0 #000;">أحمد عبدالعزيز</h2>
 <h3 style="color:#FFD6E8;font-size:4.2rem;margin:0;line-height:1.1;font-weight:900;text-shadow:2px 2px 0 #000;">مرحبا بك فى</h3>
@@ -1165,8 +1163,8 @@ document.addEventListener('selectstart',function(e){e.preventDefault();return fa
 <style>
   .game-card, .card, .game, a[href*="games/"] {
     position: relative !important;
-    background: rgba(255, 0, 0, 0.45) !important;
-    background-image: none !important;
+    background:transparent;
+    
     border: 5px solid #FFD700 !important;
     border-radius: 20px !important;
     box-shadow: 0 0 35px rgba(255,215,0,0.95), 0 0 60px rgba(255,215,0,0.5), 0 15px 30px rgba(0,0,0,0.6) !important;
@@ -1187,7 +1185,7 @@ document.addEventListener('selectstart',function(e){e.preventDefault();return fa
     font-size: 15px !important;
     font-weight: bold !important;
     color: #FFD700 !important;
-    background: rgba(0,0,0,0.55) !important;
+    background:transparent;
     border-bottom: 2px solid #FFD700 !important;
     text-shadow: 0 2px 6px rgba(0,0,0,1) !important;
     z-index: 5 !important;
@@ -1206,18 +1204,11 @@ document.addEventListener('selectstart',function(e){e.preventDefault();return fa
 </style>
    <!-- قوس قزح هو الأصل - مفيش أبيض - مفيش خط -->
 <style>
-  html { background: #9600ff !important; }
+  html { background:transparent; }
   body {
     margin: 0 !important;
     min-height: 100vh !important;
-    background: linear-gradient(to bottom,
-      #FF9EBB 0%,
-      #ffe600 20%,
-      #ff9600 40%,
-      #ff0000 60%,
-      #0064ff 80%,
-      #9600ff 100%
-    ) !important;
+    background:transparent;
     background-repeat: no-repeat !important;
     background-size: 100% 100% !important;
   }
