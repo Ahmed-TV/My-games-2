@@ -72,7 +72,7 @@ body {
   }
   .game-card {
     background:transparent;
-    border: 3px solid #4DA6FF;
+    border:3px solid #FFD700 !important;
     border-radius: 50% 50% 48% 48% / 58% 58% 42% 42%; overflow: hidden;
     text-decoration: none; color: #E8F4FF;
     transition: transform 0.3s, box-shadow 0.3s;
@@ -90,22 +90,25 @@ body {
   }
   .game-info { padding: 16px; }
   .game-info h4 { font-size: 1.2rem; margin-bottom: 6px; }
-  .game-card p, .game-info p {display:block !important; visibility:visible !important; font-size:17px !important; font-weight:700 !important; color:#0A2A5E !important; background:#FFE066 !important; padding:6px 10px !important; border-radius:12px !important; margin-top:10px !important; line-height:1.5 !important; text-shadow:none !important;}
+  .game-card p, .game-info p {display:block !important; visibility:visible !important; font-size:16px !important; font-weight:700 !important; color:#0A2A5E !important; background:#FFD700 !important; padding:8px 12px !important; border-radius:14px !important; margin:10px 0 0 0 !important; line-height:1.5 !important; white-space:normal !important; overflow:visible !important; text-overflow:clip !important;}
   
   footer { text-align: center; margin-top: 30px; padding-bottom: 20px; color: #666; font-size: 0.85rem; }
 .game-thumb{background:transparent !important; border-radius:0 !important; box-shadow:none !important; padding:8px !important; width:100% !important; height:auto !important; display:block !important; text-align:center !important; margin:0 auto 8px auto !important; font-size:44px !important; letter-spacing:4px !important; white-space:nowrap !important;}
-.game-card{padding:12px !important; min-height:0 !important; max-height:190px !important; overflow:hidden !important;}
-.game-card img{width:48px !important; height:48px !important; border-width:2px !important;}
+.game-card{padding:12px !important; min-height:0 !important; max-height:none !important; overflow:visible !important;}
+.game-card img{width:48px !important; height:48px !important; flex-shrink:0 !important; border-width:2px !important;}
 .game-thumb{font-size:28px !important; padding:4px !important;}
 .game-card h3,.game-card h4{font-size:19px !important; margin:4px 0 !important;}
 .game-card p{font-size:15px !important; padding:4px 8px !important; margin-top:6px !important;}
+.game-card{padding:10px !important; min-height:0 !important; height:auto !important;}
+.game-thumb{padding:6px !important; margin:0 0 6px 0 !important; min-height:0 !important;}
+.game-card img{width:48px !important; height:48px !important;}
 </style>
 </head>
 <body >
  
 
 <div id="splash" style="position:fixed;top:0;left:0;width:100%;height:100%;background:transparent;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:10px;box-sizing:border-box;">
-<img src="https://ahmed-tv.github.io/My-games/logo.png" style="background:transparent;width:320px;height:320px;border-radius:50%;border:5px solid #FFD700;object-fit:cover;">
+<img src="logo.png" style="background:transparent;width:320px;height:320px;border-radius:50%;border:5px solid #FFD700;object-fit:cover;">
 <h1 style="color:#FFD700;font-size:4rem;margin:0;line-height:1.1;font-weight:900;text-shadow:0 0 12px rgba(0,140,255,.8) !important;">Ahmed TV</h1>
 <h2 style="color:#FFD700;font-size:3.8rem;margin:0;line-height:1.2;font-weight:900;text-shadow:0 0 12px rgba(0,140,255,.8) !important;">أحمد عبدالعزيز</h2>
 <h3 style="color:#1877F2;font-size:4.2rem;margin:0;line-height:1.1;font-weight:900;text-shadow:0 0 12px rgba(0,140,255,.8) !important;">مرحبا بك فى</h3>
@@ -168,7 +171,7 @@ setTimeout(function(){splash.style.display='none';},2000);
         </div>
       </a>
      <a class="game-card" href="games/virus-doctor/index.html">
-  <div class="game-thumb" style="display:flex;align-items:center;justify-content:center;gap:10px;font-size:20px;font-weight:900">أحمد <img src="https://ahmed-tv.github.io/My-games/logo.png" style="width:48px;height:48px;border-radius:50%;object-fit:cover;border:3px solid #0F5CB0"> دكتور الفيروسات</div>
+  <div class="game-thumb" style="display:flex !important; justify-content:center !important; align-items:center !important; padding:6px !important;"><img src="logo.png" style="width:56px !important; height:56px !important; border-radius:50% !important; object-fit:cover !important; border:3px solid #FFD700 !important;"></div>
   <div class="game-info">
     <h4>أحمد دكتور الفيروسات</h4>
     <p>عالج العيانين قبل الفيروس!</p>
@@ -487,7 +490,7 @@ setTimeout(function(){splash.style.display='none';},2000);
   </div>
      </a>
      <a class="game-card" href="games/lifeguard/index.html">
-  <div class="game-thumb"><span style="font-size:20px;font-weight:900">أحمد</span> <img src="https://ahmed-tv.github.io/My-games/logo.png" style="width:48px;height:48px;border-radius:50%;object-fit:cover;border:3px solid #FFD700"> <span style="font-size:20px;font-weight:900">المنقذ</span></div>
+  <div class="game-thumb"><span style="font-size:20px;font-weight:900">أحمد</span> <img src="logo.png" style="width:48px;height:48px;border-radius:50%;object-fit:cover;border:3px solid #FFD700"> <span style="font-size:20px;font-weight:900">المنقذ</span></div>
   <div class="game-info">
     <h4>أحمد المنقذ</h4>
     <p>ارمي العوامة وانقذ اللي بيغرق!</p>
@@ -826,7 +829,7 @@ setTimeout(function(){splash.style.display='none';},2000);
         </div>
       </a>
      <a class="game-card" href="games/astronaut/index.html">
-  <div class="game-thumb" style="display:flex;align-items:center;justify-content:center;gap:8px;font-size:24px;font-weight:900">أحمد <img src="https://ahmed-tv.github.io/My-games/logo.png" style="width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #00E5FF"> رائد فضاء</div>
+  <div class="game-thumb" style="display:flex !important; justify-content:center !important; align-items:center !important; padding:6px !important;"><img src="logo.png" style="width:56px !important; height:56px !important; border-radius:50% !important; object-fit:cover !important; border:3px solid #FFD700 !important;"></div>
   <div class="game-info">
     <h4>أحمد رائد الفضاء</h4>
     <p>انقذ رواد الفضاء واضرب الكائن الفضائي!</p>
@@ -1136,7 +1139,7 @@ setTimeout(function(){splash.style.display='none';},2000);
   <p>اضغط على الحمام اللي بيطير • كل حمامة = +10 نقاط • 60 ثانية!</p>
      </a>
      <a class="game-card" href="games/logo-hero/index.html">
-  <div class="game-thumb" style="display:flex;align-items:center;justify-content:center;gap:8px;font-size:24px;font-weight:900">أحمد <img src="https://ahmed-tv.github.io/My-games/logo.png" style="width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #FFD700"> خارق</div>
+  <div class="game-thumb" style="display:flex !important; justify-content:center !important; align-items:center !important; padding:6px !important;"><img src="logo.png" style="width:56px !important; height:56px !important; border-radius:50% !important; object-fit:cover !important; border:3px solid #FFD700 !important;"></div>
   <div class="game-info">
     <h4>أحمد بطل خارق</h4>
     <p>انقذ الناس قبل الوحش!</p>
@@ -1206,11 +1209,14 @@ document.addEventListener('selectstart',function(e){e.preventDefault();return fa
     font-weight: bold !important;
   }
 .game-thumb{background:transparent !important; border-radius:0 !important; box-shadow:none !important; padding:8px !important; width:100% !important; height:auto !important; display:block !important; text-align:center !important; margin:0 auto 8px auto !important; font-size:44px !important; letter-spacing:4px !important; white-space:nowrap !important;}
-.game-card{padding:12px !important; min-height:0 !important; max-height:190px !important; overflow:hidden !important;}
-.game-card img{width:48px !important; height:48px !important; border-width:2px !important;}
+.game-card{padding:12px !important; min-height:0 !important; max-height:none !important; overflow:visible !important;}
+.game-card img{width:48px !important; height:48px !important; flex-shrink:0 !important; border-width:2px !important;}
 .game-thumb{font-size:28px !important; padding:4px !important;}
 .game-card h3,.game-card h4{font-size:19px !important; margin:4px 0 !important;}
 .game-card p{font-size:15px !important; padding:4px 8px !important; margin-top:6px !important;}
+.game-card{padding:10px !important; min-height:0 !important; height:auto !important;}
+.game-thumb{padding:6px !important; margin:0 0 6px 0 !important; min-height:0 !important;}
+.game-card img{width:48px !important; height:48px !important;}
 </style>
    <!-- قوس قزح هو الأصل - مفيش أبيض - مفيش خط -->
 <style>
@@ -1227,11 +1233,14 @@ document.addEventListener('selectstart',function(e){e.preventDefault();return fa
   }
   p { color: #1877F2 !important; font-weight: bold !important; }
 .game-thumb{background:transparent !important; border-radius:0 !important; box-shadow:none !important; padding:8px !important; width:100% !important; height:auto !important; display:block !important; text-align:center !important; margin:0 auto 8px auto !important; font-size:44px !important; letter-spacing:4px !important; white-space:nowrap !important;}
-.game-card{padding:12px !important; min-height:0 !important; max-height:190px !important; overflow:hidden !important;}
-.game-card img{width:48px !important; height:48px !important; border-width:2px !important;}
+.game-card{padding:12px !important; min-height:0 !important; max-height:none !important; overflow:visible !important;}
+.game-card img{width:48px !important; height:48px !important; flex-shrink:0 !important; border-width:2px !important;}
 .game-thumb{font-size:28px !important; padding:4px !important;}
 .game-card h3,.game-card h4{font-size:19px !important; margin:4px 0 !important;}
 .game-card p{font-size:15px !important; padding:4px 8px !important; margin-top:6px !important;}
+.game-card{padding:10px !important; min-height:0 !important; height:auto !important;}
+.game-thumb{padding:6px !important; margin:0 0 6px 0 !important; min-height:0 !important;}
+.game-card img{width:48px !important; height:48px !important;}
 </style>
    <!-- الجديد - سطرين في النص بالظبط + مسافة خضرا صغيرة -->
 <style>
@@ -1243,11 +1252,14 @@ document.addEventListener('selectstart',function(e){e.preventDefault();return fa
   /* قلل المسافة الخضرا بين البانر وأول كارت */
   main, .games, .container, .grid { margin-top: 4px !important; padding-top: 0 !important; }
 .game-thumb{background:transparent !important; border-radius:0 !important; box-shadow:none !important; padding:8px !important; width:100% !important; height:auto !important; display:block !important; text-align:center !important; margin:0 auto 8px auto !important; font-size:44px !important; letter-spacing:4px !important; white-space:nowrap !important;}
-.game-card{padding:12px !important; min-height:0 !important; max-height:190px !important; overflow:hidden !important;}
-.game-card img{width:48px !important; height:48px !important; border-width:2px !important;}
+.game-card{padding:12px !important; min-height:0 !important; max-height:none !important; overflow:visible !important;}
+.game-card img{width:48px !important; height:48px !important; flex-shrink:0 !important; border-width:2px !important;}
 .game-thumb{font-size:28px !important; padding:4px !important;}
 .game-card h3,.game-card h4{font-size:19px !important; margin:4px 0 !important;}
 .game-card p{font-size:15px !important; padding:4px 8px !important; margin-top:6px !important;}
+.game-card{padding:10px !important; min-height:0 !important; height:auto !important;}
+.game-thumb{padding:6px !important; margin:0 0 6px 0 !important; min-height:0 !important;}
+.game-card img{width:48px !important; height:48px !important;}
 </style>
    <script>
 let _w = false;
